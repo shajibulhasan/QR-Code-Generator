@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app">
+    <div class="card">
+
+      <h1>QR Code Generator</h1>
+      <p class="subtitle">Create scan-safe QR codes with or without logo</p>
+
+      <div class="input-group">
+        <input type="text" id="qrText" placeholder="Paste URL or enter text">
+      </div>
+
+      <label class="upload-box">
+        <input type="file" id="logoInput" accept="image/*">
+        <span>📤 Upload Logo (optional)</span>
+      </label>
+
+      <div class="logo-preview">
+        <img id="logoPreview">
+      </div>
+
+      <button class="primary-btn" onclick="generateQR()">Generate QR</button>
+
+      <div class="qr-section">
+        <canvas id="qrCanvas"></canvas>
+      </div>
+
+      <a id="downloadBtn" class="download-btn" download="qr-code.png">
+        ⬇ Download QR
+      </a>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
